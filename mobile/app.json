@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "PyroAlert",
+    "slug": "pyroalert",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "pyroalert",
+    "backgroundColor": "#080C18",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#080C18"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pyroalert.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#080C18",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.pyroalert.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
